@@ -26,6 +26,10 @@ code {
     direction: ltr !important;
 }
 
+code.hljs {
+    color: var(--hljs-color);
+}
+
 /* make long words/inline code not x overflow */
 main {
     overflow-wrap: break-word;

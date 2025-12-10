@@ -68,6 +68,8 @@ html:not(.js) {
   --footnote-highlight: #2d2df1;
 
   --overlay-bg: rgba(36, 39, 47, 0.3);
+
+  --hljs-color: #000000;
 }
 
 .dark {
@@ -122,6 +124,8 @@ html:not(.js) {
   --footnote-highlight: #17cac6;
 
   --overlay-bg: rgba(0, 19, 36, 0.6);
+
+  --hljs-color: #FFFFFF;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -176,5 +180,7 @@ html:not(.js) {
     --footnote-highlight: #17cac6;
 
     --overlay-bg: rgba(0, 19, 36, 0.6);
+
+    --hljs-color: #FFFFFF;
   }
 }
