@@ -8,8 +8,9 @@
   --page-padding: 15px;
   --content-max-width: 750px;
   --menu-bar-height: 50px;
-  --mono-font: "Source Code Pro", Consolas, "Ubuntu Mono", Menlo,
-    "DejaVu Sans Mono", monospace, monospace;
+  --mono-font:
+    "Source Code Pro", Consolas, "Ubuntu Mono", Menlo, "DejaVu Sans Mono",
+    monospace, monospace;
   --code-font-size: 0.875em; /* please adjust the ace font size accordingly in editor.js */
   --searchbar-margin-block-start: 5px;
 }
@@ -44,6 +45,12 @@ html:not(.js) {
   --quote-border: #8080f3;
 
   --warning-border: #ff8e00;
+
+  --blockquote-note-color: #0969da;
+  --blockquote-tip-color: #008000;
+  --blockquote-important-color: #8250df;
+  --blockquote-warning-color: #9a6700;
+  --blockquote-caution-color: #b52731;
 
   --table-border-color: #ccd0d3;
   --table-header-bg: #c7d6ff;
@@ -100,6 +107,12 @@ html:not(.js) {
 
   --warning-border: #ff8e00;
 
+  --blockquote-note-color: #4493f8;
+  --blockquote-tip-color: #08ae08;
+  --blockquote-important-color: #ab7df8;
+  --blockquote-warning-color: #d29922;
+  --blockquote-caution-color: #d91b29;
+
   --table-border-color: #334250;
   --table-header-bg: #131e4f;
   --table-alternate-bg: #192a39;
@@ -125,7 +138,7 @@ html:not(.js) {
 
   --overlay-bg: rgba(0, 19, 36, 0.6);
 
-  --hljs-color: #FFFFFF;
+  --hljs-color: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -157,6 +170,12 @@ html:not(.js) {
 
     --warning-border: #ff8e00;
 
+    --blockquote-note-color: #4493f8;
+    --blockquote-tip-color: #08ae08;
+    --blockquote-important-color: #ab7df8;
+    --blockquote-warning-color: #d29922;
+    --blockquote-caution-color: #d91b29;
+
     --table-border-color: #334250;
     --table-header-bg: #131e4f;
     --table-alternate-bg: #192a39;
@@ -181,6 +200,6 @@ html:not(.js) {
 
     --overlay-bg: rgba(0, 19, 36, 0.6);
 
-    --hljs-color: #FFFFFF;
+    --hljs-color: #ffffff;
   }
 }
