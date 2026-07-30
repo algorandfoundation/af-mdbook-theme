@@ -703,12 +703,20 @@ aria-label="Show hidden lines"></button>';
         function hideHelp() {
             document.getElementById('mdbook-help-container').style.display = 'none';
         }
+        function zoomOutImages() {
+            for (const elem of Array.from(document.querySelectorAll('input.checkbox-img'))) {
+                elem.checked = false;
+            }
+        }
 
         // Usually needs the Shift key to be pressed
         switch (e.key) {
         case '?':
             e.preventDefault();
             showHelp();
+            break;
+        case 'Escape':
+            zoomOutImages();
             break;
         }
 
